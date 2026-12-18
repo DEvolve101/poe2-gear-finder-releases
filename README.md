@@ -27,14 +27,16 @@ It is saved on your PC and not asked for again.
 
 - A key is personal: it carries a label saying whose it is, the day it was made and, sometimes, a last day.
   It is checked on your PC. No server is involved and nothing about the key is sent anywhere.
-- To see whose key is in use, or to remove it, click the app's icon at the left of the title bar and choose
-  **Licensed to ...**.
+- To see whose key is in use, or to remove it, press **About & updates** at the bottom right of the window.
 - If the app says a key has ended or has been turned off, ask for a new one.
 
 ## Updates
 
 The app checks for a new version each time it starts (and every few hours while it is open). When one has been
-downloaded, a strip appears at the bottom of the window: **Version x.y.z is ready. Restart**. The version you
+downloaded, a strip appears at the bottom of the window: **Version x.y.z is ready. Restart**.
+
+To check yourself, press **About & updates** at the bottom right of the window, then **Check for updates**. The
+same panel shows the version, whose key is in use, and where the app's log file is. The version you
 are running is shown in the window's title bar.
 
 If you installed version 1.1.1 or older and it never offers an update, download the installer above and run it
