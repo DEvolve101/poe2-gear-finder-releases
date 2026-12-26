@@ -61,6 +61,9 @@ The login is kept on your PC in `%APPDATA%\PoE2GearFinder\WebView2`. To remove i
 - Your level and character are picked up from the game by themselves.
 - **Copy gear from the game**: press the button, then in the game hover each item you are wearing and press
   Ctrl+C. Each one drops into its slot.
+- **Build guides**: pick your build in the gear tab, or add one yourself with **Add a guide from a saved page…**
+  (a guide page from mobalytics.gg or maxroll.gg that you saved from your browser). The fold-out under that button,
+  **How to add a guide, and which site to use**, has the steps. The file is read on your PC; no guide site is contacted.
 - Buying always happens on the official trade site. The app can open the right page there for you; it never
   buys anything and never messages a seller.
 
