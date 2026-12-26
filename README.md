@@ -44,7 +44,7 @@ over your copy. Your settings and key are kept.
 
 ## Signing in to Path of Exile (optional)
 
-The gear tab has a **Sign in to Path of Exile** button. It opens the real pathofexile.com login page in a window
+The gear tab has a **Sign in to Path of Exile** button, at the bottom of **Build and guide setup** (press **Change build**). It opens the real pathofexile.com login page in a window
 of the app's own built-in browser, with the address shown at the top. You sign in there yourself (email, Steam,
 Epic Games, Xbox Live or PlayStation Network), as in a normal browser. The app never sees, fills in or copies your
 password, codes or cookies, and uses the signed-in browser only for the same trade-site lookups it makes when
@@ -55,11 +55,11 @@ The login is kept on your PC in `%APPDATA%\PoE2GearFinder\WebView2`. To remove i
 
 ## Using it
 
-- **On top** keeps the window above the game. Run the game in windowed or borderless mode for that to work.
+- **Stay on top** keeps the window above the game. Run the game in windowed or borderless mode for that to work.
 - **Alt+Shift+C** shows the window, or hides it when it is already in front.
-- **Move to** snaps the window to an edge of the screen.
+- **Snap to…** snaps the window to an edge of the screen.
 - Your level and character are picked up from the game by themselves.
-- **Copy gear from the game**: press the button, then in the game hover each item you are wearing and press
+- **Add gear from the game**: press the button, then in the game hover each item you are wearing and press
   Ctrl+C. Each one drops into its slot.
 - **Build guides**: pick your build in the gear tab, or add one yourself with **Add a guide from a saved page…**
   (a guide page from mobalytics.gg or maxroll.gg that you saved from your browser). The fold-out under that button,
@@ -71,7 +71,7 @@ The login is kept on your PC in `%APPDATA%\PoE2GearFinder\WebView2`. To remove i
 
 - **The game's log file** (`logs\Client.txt` in the game's folder), only for the lines that say a character
   reached a level. That is how it knows your character's name, class and level.
-- **The clipboard**, only while "Copy gear from the game" is listening (it stops by itself after five minutes
+- **The clipboard**, only while "Add gear from the game" is waiting for items (it stops by itself after five minutes
   without a new item), and only text that looks like a copied game item is used.
 - **Nothing from the game itself.** It does not read the game's memory, files or network traffic, and it does
   not press keys or click in the game.
