@@ -42,6 +42,17 @@ are running is shown in the window's title bar.
 If you installed version 1.1.1 or older and it never offers an update, download the installer above and run it
 over your copy. Your settings and key are kept.
 
+## Signing in to Path of Exile (optional)
+
+The gear tab has a **Sign in to Path of Exile** button. It opens the real pathofexile.com login page in a window
+of the app's own built-in browser, with the address shown at the top. You sign in there yourself (email, Steam,
+Epic Games, Xbox Live or PlayStation Network), as in a normal browser. The app never sees, fills in or copies your
+password, codes or cookies, and uses the signed-in browser only for the same trade-site lookups it makes when
+signed out.
+
+The login is kept on your PC in `%APPDATA%\PoE2GearFinder\WebView2`. To remove it, press the same button and use
+**Log Out** on the site, or close the app and delete that folder (that also resets the app's saved settings and gear).
+
 ## Using it
 
 - **On top** keeps the window above the game. Run the game in windowed or borderless mode for that to work.
